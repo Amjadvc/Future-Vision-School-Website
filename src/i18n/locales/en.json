@@ -1,0 +1,836 @@
+{
+  "header": {
+    "home": "Home",
+    "about": "About",
+    "academicPrograms": "Academic Programs",
+    "gallery": "Gallery",
+    "contact": "Contact",
+    "studentRegister": "Student Register",
+    "english": "EN",
+    "arabic": "AR"
+  },
+
+  "footer": {
+    "description": "A vibrant learning community focused on academic excellence, innovation, and student success. Preparing leaders for tomorrow.",
+    "quickLinksTitle": "Quick Links",
+    "contactTitle": "Contact Us",
+    "socialTitle": "Stay Connected",
+    "socialDescription": "Follow us for updates, events, and school news.",
+    "copyright": "© {{year}} Future Vision Private School. All rights reserved.",
+    "bottomLinks": {
+      "privacyPolicy": "Privacy Policy",
+      "termsOfService": "Terms of Service"
+    },
+    "quickLinks": {
+      "home": "Home",
+      "about": "About",
+      "academicPrograms": "Academic Programs",
+      "gallery": "Gallery",
+      "contact": "Contact"
+    },
+    "contact": {
+      "address": "Future Vision School, Damascus, Syria",
+      "email": "info@futurevision.edu",
+      "phone": "+963 944 123 456"
+    },
+    "socials": {
+      "facebook": "Facebook",
+      "instagram": "Instagram",
+      "whatsapp": "WhatsApp"
+    }
+  },
+
+  "hero": {
+    "badge": "Admissions Open 2026",
+    "title": "Igniting Minds,",
+    "highlight": "Inspiring Futures.",
+    "description": "Join a vibrant community where innovation meets excellence. We nurture every student's potential through modern education.",
+    "applyNow": "Apply Now",
+    "campusTour": "Campus Tour",
+    "openSchoolVideo": "Open school video",
+    "playVideo": "Play video",
+    "heroImageAlt": "School platform preview",
+    "trustTitle": "Trusted by Parents",
+    "trustRatingLabel": "5 star rating",
+    "avatarAlt1": "Parent avatar 1",
+    "avatarAlt2": "Parent avatar 2",
+    "avatarAlt3": "Parent avatar 3",
+    "starAlt": "star"
+  },
+
+  "services": {
+    "subtitle": "What We Offer",
+    "title": "Services tailored for student success",
+    "prevSlide": "Previous slide",
+    "nextSlide": "Next slide",
+    "goToSlide": "Go to slide {{number}}",
+    "items": {
+      "transportation": {
+        "title": "Transportation",
+        "description": "Safe and reliable bus services covering all city districts with real-time tracking."
+      },
+      "dining": {
+        "title": "Nutritious Dining",
+        "description": "Healthy, balanced meals prepared daily, catering to various dietary needs and preferences."
+      },
+      "tech": {
+        "title": "Tech Support",
+        "description": "1:1 device support, digital skills training, and a dedicated IT helpdesk for students."
+      },
+      "library": {
+        "title": "Modern Library",
+        "description": "Access thousands of books, digital resources, quiet study zones, and modern tech labs."
+      },
+      "wellbeing": {
+        "title": "Student Wellbeing",
+        "description": "Focused support on mental health, confidence building, and overall student wellbeing."
+      }
+    }
+  },
+
+  "coreValues": {
+    "subtitle": "Core Values",
+    "title": "Building Character, Shaping Leaders",
+    "description": "Our core values are the compass that guides our educational philosophy and community interactions.",
+    "items": {
+      "innovation": {
+        "title": "Innovation",
+        "description": "Fostering creativity and critical thinking through project-based learning to prepare students for a rapidly changing world."
+      },
+      "community": {
+        "title": "Community",
+        "description": "Building strong partnerships among students, parents, and educators to create a supportive and inclusive environment."
+      },
+      "excellence": {
+        "title": "Excellence",
+        "description": "Striving for the highest standards in academics, athletics, and arts to develop well-rounded individuals."
+      }
+    }
+  },
+
+  "appDownload": {
+    "title": "Stay Connected on the Go!",
+    "description": "Track student attendance, view academic results, explore events, and monitor registration status all in one app.",
+    "appStoreText": "Download on the",
+    "appStorePlatform": "App Store",
+    "googlePlayText": "Get it on",
+    "googlePlayPlatform": "Google Play",
+    "stats": {
+      "downloads": "Downloads",
+      "rating": "App Rating",
+      "support": "Support"
+    },
+    "phone": {
+      "greeting": "Hello, Sami!",
+      "studentInfo": "Grade 4 • Room 14",
+      "upcomingEvent": "Upcoming Event",
+      "eventTitle": "Science Fair 2024",
+      "eventTime": "Friday, 10:00 AM",
+      "currentClass": "Current Class",
+      "className": "Mathematics",
+      "attendanceStatus": "Attendance Status",
+      "statusText": "Student is absent today"
+    }
+  },
+
+  "aboutHero": {
+    "badge": "Our Mission",
+    "badgeIconLabel": "check",
+    "title": "Fostering Curiosity,",
+    "highlight": "Empowering Generations.",
+    "description": "To provide a dynamic and inclusive learning environment where every student is inspired to reach their full potential, embrace innovation, and contribute positively to our global community.",
+    "stats": {
+      "items": {
+        "foundedYear": {
+          "label": "Founded Year"
+        },
+        "totalStudents": {
+          "label": "Total Students"
+        },
+        "collegeRate": {
+          "label": "College Rate"
+        },
+        "studentRatio": {
+          "label": "Student Ratio"
+        }
+      }
+    }
+  },
+
+  "legacySection": {
+    "subtitle": "Our Journey",
+    "title": "A Legacy of Excellence",
+    "description": "From our humble beginnings to becoming a beacon of modern education."
+  },
+
+  "legacyTimeline": {
+    "items": {
+      "foundation": {
+        "year": "1995",
+        "title": "Foundation Stone Laid",
+        "description": "Founded by a group of visionary educators committed to bringing progressive education to the city.",
+        "imageAlt": "School foundation ceremony with original campus building"
+      },
+      "scienceWing": {
+        "year": "2011",
+        "title": "Science Wing Expansion",
+        "description": "Inauguration of the state of the art Science and Technology block introducing modern labs.",
+        "imageAlt": "Modern science laboratory with students conducting experiments"
+      },
+      "digitalIntegration": {
+        "year": "2020",
+        "title": "Digital Integration",
+        "description": "Launch of the 1:1 iPad program for all students and complete digitization of the library resources.",
+        "imageAlt": "Students using digital tablets and modern classroom technology"
+      },
+      "greenCampus": {
+        "year": "2026",
+        "title": "Green Campus Initiative",
+        "description": "Commitment to sustainability with solar panel installation and a new community garden project.",
+        "imageAlt": "Solar panels installation and green campus garden project"
+      }
+    }
+  },
+
+  "principalsSection": {
+    "subtitle": "Leadership",
+    "title": "Meet Our Principals",
+    "actions": {
+      "emailAria": "Email {{name}}",
+      "callAria": "Call {{name}}"
+    },
+    "items": {
+      "principal": {
+        "name": "Dr Sarah Ahmed",
+        "role": "School Principal",
+        "description": "Dr Sarah leads the school with a strong vision for academic excellence fostering innovation leadership and a supportive learning environment"
+      },
+      "vicePrincipal": {
+        "name": "Mr Majed Khaled",
+        "role": "Vice Principal",
+        "description": "Mr Majed manages school operations and academic planning ensuring programs run smoothly and meet high educational standards"
+      },
+      "activitiesDirector": {
+        "name": "Ms Layla Saeed",
+        "role": "Activities Director",
+        "description": "Ms Layla oversees student activities and engagement building a vibrant school culture through teamwork and leadership programs"
+      },
+      "studentCounselor": {
+        "name": "Mr Dawood Karim",
+        "role": "Student Counselor",
+        "description": "Mr Dawood supports students personal and emotional well being guiding them through challenges with care and professional support"
+      }
+    }
+  },
+
+  "communitySection": {
+    "title": "Join Our Vibrant Community",
+    "description": "Whether you are a parent a talented teacher or a community partner there is a place for you at Future Vision Private School",
+    "buttonLabel": "Contact Us"
+  },
+
+  "academicHero": {
+    "badge": "Academic Excellence",
+    "badgeIconLabel": "check",
+    "title": "Shaping the Future",
+    "highlight": "Inspiring Generations",
+    "description": "We provide a comprehensive and innovative educational environment for Kindergarten and Elementary students focusing on strong foundations holistic development and a love for learning",
+    "button": "Register Now"
+  },
+
+  "academicPrograms": {
+    "subtitle": "Educational Pathways",
+    "title": "Our Academic Programs",
+    "description": "Advanced curricula designed to build student character and develop their skills.",
+    "items": {
+      "kindergarten": {
+        "badge": "Foundation Stage",
+        "title": "Kindergarten KG",
+        "description": "At this stage we focus on play based learning developing social and motor skills and building a strong foundation for reading and writing in a safe and stimulating environment",
+        "features": [
+          "Certified Montessori Curriculum",
+          "Interactive Activities for Creativity",
+          "Individualized Care for Every Child"
+        ],
+        "age": "Ages 3 to 5 Years"
+      },
+      "elementary": {
+        "badge": "Core Stage",
+        "title": "Elementary Phase",
+        "description": "An integrated educational program combining academic excellence with extracurricular activities to enhance critical thinking and build leadership character in students",
+        "features": [
+          "Bilingual Education Arabic and English",
+          "Modern Science and Computer Labs",
+          "Diverse Sports and Art Programs"
+        ],
+        "age": "Ages 6 to 11 Years"
+      }
+    },
+    "actions": {
+      "requiredDocuments": "Required Documents"
+    }
+  },
+
+  "teachersSection": {
+    "subtitle": "Our Team",
+    "title": "Meet Our Teachers",
+    "items": {
+      "music": {
+        "name": "Ms Noor Hassan",
+        "role": "Music Teacher",
+        "description": "Ms Noor inspires students to explore rhythm creativity and self expression through engaging music lessons and performances"
+      },
+      "sports": {
+        "name": "Mr Omar Rashid",
+        "role": "Sports Teacher",
+        "description": "Mr Omar promotes teamwork discipline and healthy habits through dynamic sports activities and physical education programs"
+      },
+      "mathematics": {
+        "name": "Ms Huda Kareem",
+        "role": "Mathematics Teacher",
+        "description": "Ms Huda helps students build strong problem solving skills and confidence in mathematics through clear and interactive lessons"
+      },
+      "science": {
+        "name": "Mr Youssef Adel",
+        "role": "Science Teacher",
+        "description": "Mr Youssef encourages curiosity and discovery by making science exciting practical and connected to everyday life"
+      }
+    }
+  },
+
+  "requiredDocumentsPage": {
+    "backLink": "Back to Academic Programs",
+    "checklistTitle": "Documents Checklist",
+    "checklistDescription": "Please prepare the following documents before starting the registration process.",
+    "notesTitle": "Important Notes",
+    "helpTitle": "Need Help",
+    "helpDescription": "Contact the admissions team for support with required documents application steps or verification details.",
+    "registerButton": "Register Now",
+    "contactButton": "Contact Admissions"
+  },
+
+  "requiredDocumentsData": {
+    "kg": {
+      "title": "Required Documents",
+      "subtitle": "Kindergarten KG",
+      "badge": "Foundation Stage",
+      "description": "To complete the kindergarten admission process please prepare the following documents and upload them through our online registration system.",
+      "documents": [
+        "Student Birth Certificate PDF or image format",
+        "Family Book Document PDF or image format",
+        "Recent Student Personal Photo",
+        "Student Information First Name Last Name Birth Date Gender",
+        "Parent Information Father Name Mother Name Address",
+        "Contact Information Phone number verification required",
+        "Grade Selection KG1 or KG2"
+      ],
+      "notes": [
+        "All documents must be clear and readable.",
+        "Phone verification is required to complete the registration.",
+        "Birth certificate and family book are mandatory documents.",
+        "Student photo should be recent and clear.",
+        "Registration is completed through our 4 step online process."
+      ]
+    },
+    "elementary": {
+      "title": "Required Documents",
+      "subtitle": "Elementary Phase",
+      "badge": "Core Stage",
+      "description": "To apply for the elementary phase please prepare the following documents and information for our online registration system.",
+      "documents": [
+        "Student Birth Certificate PDF or image format",
+        "Family Book Document PDF or image format",
+        "Recent Student Personal Photo",
+        "Student Information First Name Last Name Birth Date Gender",
+        "Parent Information Father Name Mother Name Address",
+        "Contact Information Phone number verification required",
+        "Grade Selection Grade 1 to 6",
+        "Last Class Certification required for Grade 2 and above"
+      ],
+      "notes": [
+        "All documents must be clear and readable.",
+        "Phone verification is required to complete the registration.",
+        "Birth certificate and family book are mandatory documents.",
+        "Last class certification is required for students applying to Grade 2 or higher.",
+        "Registration is completed through our 4 step online process."
+      ]
+    }
+  },
+
+  "contactHero": {
+    "badge": "We are here to help",
+    "badgeIconLabel": "contact",
+    "title": "Get in Touch with our",
+    "highlight": "Admissions Team",
+    "description": "Have questions We are ready to answer Contact us to learn more about our programs arrange a visit or ask about anything you need"
+  },
+
+  "contact": {
+    "form": {
+      "title": "Send us a message",
+      "fields": {
+        "first_name": {
+          "label": "First Name",
+          "placeholder": "Enter your first name"
+        },
+        "last_name": {
+          "label": "Last Name",
+          "placeholder": "Enter your last name"
+        },
+        "email": {
+          "label": "Email Address",
+          "placeholder": "example@email.com"
+        },
+        "subject": {
+          "label": "Subject",
+          "placeholder": "General Inquiry"
+        },
+        "message": {
+          "label": "Message",
+          "placeholder": "How can we help you?"
+        }
+      },
+      "subject_options": {
+        "general_inquiry": "General Inquiry",
+        "admissions": "Admissions",
+        "academic_support": "Academic Support",
+        "hiring": "Join Our Team"
+      },
+      "messages": {
+        "success": "Your message has been sent successfully.",
+        "error": "Something went wrong. Please try again."
+      },
+      "actions": {
+        "submit": "Send Message",
+        "sending": "Sending..."
+      },
+      "errors": {
+        "first_name": {
+          "min": "First name must be at least 2 characters."
+        },
+        "last_name": {
+          "min": "Last name must be at least 2 characters."
+        },
+        "email": {
+          "required": "Email address is required.",
+          "invalid": "Please enter a valid email address."
+        },
+        "subject": {
+          "required": "Please select a subject."
+        },
+        "message": {
+          "min": "Message must be at least 10 characters."
+        }
+      }
+    },
+    "info": {
+      "title": "Contact Information",
+      "description": "Reach us through any of the following channels.",
+      "items": {
+        "address": {
+          "title": "Address",
+          "description": "Education Avenue, Al Nahda District"
+        },
+        "phone": {
+          "title": "Phone"
+        },
+        "email": {
+          "title": "Email"
+        }
+      },
+      "social": {
+        "facebook": "Facebook",
+        "instagram": "Instagram",
+        "whatsapp": "WhatsApp"
+      }
+    }
+  },
+
+  "faq": {
+    "subtitle": "FAQ",
+    "title": "Frequently Asked Questions",
+    "items": {
+      "school-hours": {
+        "question": "What are the school hours?",
+        "answer": "The first period begins at 7:30 AM. The school day ends at 1:30 PM for elementary grades and 2:15 PM for higher grades."
+      },
+      "registration": {
+        "question": "When does registration for next year begin?",
+        "answer": "Registration typically opens at the beginning of the second semester. We recommend early registration to guarantee a seat, especially for early grades."
+      },
+      "transportation": {
+        "question": "Is school transportation available?",
+        "answer": "Yes, the school provides a network of modern, air-conditioned buses covering most neighborhoods, with supervisors to ensure student safety."
+      },
+      "activities": {
+        "question": "Are there extracurricular activities?",
+        "answer": "Absolutely, we offer a wide range of activities including sports, arts, robotics, and reading clubs to enhance student skills."
+      },
+      "progress": {
+        "question": "How can I track my child's progress?",
+        "answer": "You can use the online Parent Portal to track grades, attendance, and communicate directly with teachers."
+      },
+      "admission": {
+        "question": "What are the admission requirements?",
+        "answer": "Admission requires passing a personal interview for both the student and parent, and submitting previous academic records for transfers."
+      }
+    }
+  },
+
+  "gallery": {
+    "newsletter": {
+      "title": "Stay Updated",
+      "description": "Don't miss out on upcoming events and new gallery additions. Subscribe to our weekly newsletter for the latest school news."
+    }
+  },
+
+  "galleryHero": {
+    "badge": "Campus Life in Focus",
+    "title": "Capturing Our",
+    "highlight": "Vibrant Spirit",
+    "description": "Explore the moments that define our community. From classroom breakthroughs to athletic triumphs, see what makes Future Vision Private School special."
+  },
+
+  "galleryImages": {
+    "sectionHeader": {
+      "subtitle": "Photo Gallery",
+      "title": "School Life & Student Activities"
+    },
+    "filters": {
+      "all": "All",
+      "academics": "Academics",
+      "sports": "Sports",
+      "events": "Events"
+    },
+    "categories": {
+      "academics": "Academics",
+      "sports": "Sports",
+      "events": "Events"
+    },
+    "titles": {
+      "event1": "Interactive Classroom Learning",
+      "event2": "Hands-On Learning Activities",
+      "event3": "Creative Play-Based Learning",
+      "event4": "Collaborative Classroom Work",
+      "event5": "Active Student Participation",
+      "event6": "Engaging Classroom Environment",
+      "event7": "Teacher-Led Interactive Session",
+      "event8": "Student Reading Circle",
+      "event9": "Guided Learning and Exploration",
+      "event10": "School Football Match",
+      "event11": "Basketball Team in Action",
+      "event12": "Outdoor Physical Education",
+      "event13": "Annual Sports Day Race",
+      "event14": "Joyful School Celebration",
+      "event15": "Student Achievement Ceremony",
+      "event16": "Creative Art Exhibition",
+      "event17": "Interactive Student Activity"
+    },
+    "descriptions": {
+      "event1": "Students actively participate in class by raising hands and engaging with the teacher.",
+      "event2": "Young learners develop skills through hands-on educational play and teamwork.",
+      "event3": "Children explore creativity through play-based learning activities in a supportive environment.",
+      "event4": "Students collaborate and share ideas while working together on classroom activities.",
+      "event5": "An energetic classroom where students actively engage and participate in lessons.",
+      "event6": "A dynamic and supportive classroom setting designed to enhance student learning.",
+      "event7": "Teacher guiding students through interactive discussion and learning activities.",
+      "event8": "Students enjoy reading together and developing their language and comprehension skills.",
+      "event9": "Students explore new concepts through guided instruction and classroom interaction.",
+      "event10": "Students enjoy a friendly football match that builds teamwork, coordination, and school spirit.",
+      "event11": "Students take part in an exciting basketball session that encourages energy, focus, and cooperation.",
+      "event12": "Students participate in outdoor physical education activities guided by their teacher on the school field.",
+      "event13": "Students compete in a lively sports day race filled with enthusiasm, determination, and cheering classmates.",
+      "event14": "Students and teachers gather for a cheerful school celebration filled with laughter, decorations, and shared moments.",
+      "event15": "Students proudly receive certificates during a special school ceremony that celebrates achievement and progress.",
+      "event16": "Students present their creative work during an art exhibition that highlights talent, imagination, and expression.",
+      "event17": "Students engage in a collaborative school activity that promotes creativity, communication, and teamwork."
+    },
+    "toggleShow": "Show image details",
+    "toggleHide": "Hide image details",
+    "emptyTitle": "No images found",
+    "emptyDescription": "Try selecting another gallery category.",
+    "loading": "Loading...",
+    "loadMore": "Load More Photos"
+  },
+
+  "newsletter": {
+    "placeholder": "Enter your email address",
+    "subscribe": "Subscribe",
+    "subscribing": "Subscribing...",
+    "success": "You have subscribed successfully.",
+    "error": "Something went wrong. Please try again.",
+    "validation": {
+      "emailRequired": "Email address is required.",
+      "emailInvalid": "Please enter a valid email address."
+    }
+  },
+
+  "studentRegister": {
+    "badge": "New Student Registration",
+    "title": "Let's Get Started",
+    "description": "Join our vibrant learning community. Complete the form below to register your child for the upcoming academic year."
+  },
+
+  "registration": {
+    "steps": {
+      "program": "Program",
+      "details": "Details",
+      "documents": "Documents",
+      "verification": "Verification"
+    },
+    "programStep": {
+      "chooseLevel": "Choose Level",
+      "studentInformation": "Student Information",
+      "firstName": "First Name",
+      "lastName": "Last Name",
+      "dateOfBirth": "Date of Birth",
+      "gender": "Gender",
+      "selectGender": "Select Gender",
+      "grade": "Grade",
+      "selectGrade": "Select Grade",
+      "chooseLevelFirst": "Choose level first"
+    },
+    "detailsStep": {
+      "title": "Parent Details",
+      "description": "Add the parent or guardian contact information for this application.",
+      "fatherName": "Father Name",
+      "motherName": "Mother Name",
+      "homeAddress": "Home Address",
+      "emailOptional": "Email Address (Optional)",
+      "marketingConsent": "I agree to receive school updates, announcements, and marketing emails on this address.",
+      "mobilePhone": "Mobile phone",
+      "mobilePhonePlaceholder": "09XXXXXXXX or 9639XXXXXXXX"
+    },
+    "documentsStep": {
+      "title": "Upload Documents",
+      "description": "Please upload the required student documents to continue the application.",
+      "birthCertificate": "Birth Certificate",
+      "birthCertificateDescription": "Upload the student birth certificate in PDF or image format.",
+      "familyBook": "Family Book",
+      "familyBookDescription": "Upload the family book document in PDF or image format.",
+      "studentPhoto": "Student Photo",
+      "studentPhotoDescription": "Upload a recent student personal photo.",
+      "lastClassCertification": "Last Class Certification",
+      "lastClassCertificationDescription": "Upload the latest class certification for students applying to Grade 2 or above."
+    },
+    "emailStep": {
+      "title": "Verify your email",
+      "description": "Enter your email address and we will send you a verification code.",
+      "enterEmailAddress": "Enter your email address",
+      "emailCodeInfo": "Please use a valid email to receive the OTP code.",
+      "emailAddress": "Email address",
+      "emailPlaceholder": "parent@email.com",
+      "marketingConsent": "I agree to receive updates and marketing emails in the future."
+    },
+    "otpStep": {
+      "title": "Enter Verification Code",
+      "description": "We sent a 6-digit verification code to",
+      "didntReceive": "Didn't receive the code?",
+      "resending": "Resending...",
+      "resendCode": "Resend Code",
+      "changeEmail": "Change Email"
+    },
+    "submitStep": {
+      "title": "Ready to Submit",
+      "description": "Your email has been verified successfully. Review your information and submit your application to complete the process."
+    },
+    "successStep": {
+      "badge": "application submitted",
+      "title": "Registration Complete!",
+      "description": "Your application has been submitted successfully. Download our mobile app to track your registration status, receive updates, and know when your application is accepted or if any additional information is required.",
+      "appStore": "Download on App Store",
+      "googlePlay": "Get it on Google Play"
+    },
+    "footer": {
+      "nextStep": "Next Step",
+      "sendEmailCode": "Send Email Code",
+      "sending": "Sending...",
+      "verifyCode": "Verify Code",
+      "verifying": "Verifying...",
+      "submitApplication": "Submit Application",
+      "submitting": "Submitting...",
+      "back": "Back"
+    },
+    "messages": {
+      "sendOtpFailed": "Failed to send email verification code.",
+      "invalidEmailRetry": "Email is invalid. Please change the email and try again.",
+      "resendSuccess": "A new verification code has been sent.",
+      "resendFailed": "Failed to resend the verification code.",
+      "verificationFailed": "Verification failed",
+      "submitFailed": "Submit application failed:",
+      "emailAlreadyTaken": "This email is already registered.",
+      "invalidOtp": "The verification code is invalid."
+    },
+    "validation": {
+      "chooseLevel": "Please choose a level.",
+      "chooseGrade": "Please choose a grade.",
+      "firstNameMin": "First name must be at least 2 characters.",
+      "lastNameMin": "Last name must be at least 2 characters.",
+      "birthDateRequired": "Birth date is required.",
+      "invalidBirthDate": "Please enter a valid date of birth.",
+      "birthDateNotFuture": "Date of birth cannot be in the future.",
+      "birthDateTooOld": "Date of birth must be 2010 or later.",
+      "invalidKgAge": "Kindergarten students must usually be between 3 and 6 years old.",
+      "invalidElementaryAge": "Elementary students must usually be between 6 and 15 years old.",
+      "selectGender": "Please select a gender.",
+      "fatherNameMin": "Father name must be at least 2 characters.",
+      "motherNameMin": "Mother name must be at least 2 characters.",
+      "addressMin": "Address must be at least 5 characters.",
+      "validEmail": "Please enter a valid email address.",
+      "enterEmail": "Email address is required.",
+      "emailConsent": "Please confirm that you agree to receive emails.",
+      "uploadBirthCertificate": "Please upload the birth certificate.",
+      "uploadFamilyBook": "Please upload the family book.",
+      "uploadStudentPhoto": "Please upload the student photo.",
+      "uploadLastClassCertification": "Please upload the last class certification for Grade 2 or above.",
+      "enterPhone": "Please enter your phone number.",
+      "validSyrianPhone": "Enter a valid Syrian mobile number like 0992952311 or 963992952311.",
+      "validSyrianPhoneAlt": "Enter a valid Syrian mobile number like 0992656372 or 963992656372.",
+      "validOtp": "Enter a valid 6-digit verification code.",
+      "validFileType": "Only JPG, PNG, or PDF files are allowed.",
+      "maxFileSize": "File size must be 5MB or less."
+    },
+    "options": {
+      "kindergarten": "Kindergarten",
+      "elementary": "Elementary",
+      "male": "Male",
+      "female": "Female"
+    },
+    "levels": {
+      "kindergarten": {
+        "title": "Kindergarten (KG)",
+        "description": "For children aged 4-5 years. A playful start to their journey."
+      },
+      "elementary": {
+        "title": "Elementary (Grades 1-6)",
+        "description": "Building strong foundations in core subjects and creativity."
+      }
+    },
+    "grades": {
+      "kg1": "KG1",
+      "kg2": "KG2",
+      "grade1": "Grade 1",
+      "grade2": "Grade 2",
+      "grade3": "Grade 3",
+      "grade4": "Grade 4",
+      "grade5": "Grade 5",
+      "grade6": "Grade 6"
+    },
+    "gradeCard": {
+      "selected": "Selected"
+    },
+    "uploadCard": {
+      "uploadFile": "Upload File",
+      "noFileSelected": "No file selected"
+    }
+  },
+
+  "privacy": {
+    "back": "Back",
+    "title": "Privacy Policy",
+    "lastUpdated": "Last updated:",
+    "intro": "Future Vision Private School respects your privacy and is committed to protecting your personal data.",
+    "footer": "Future Vision Private School",
+    "sections": {
+      "collect": {
+        "title": "1. Information We Collect",
+        "desc": "We may collect the following information when you use our website:",
+        "items": {
+          "student": "Student information (name, age, grade)",
+          "parent": "Parent information (name, phone number, email)",
+          "documents": "Documents submitted during registration",
+          "forms": "Any information provided through forms"
+        }
+      },
+      "use": {
+        "title": "2. How We Use Information",
+        "desc": "We use your information to:",
+        "items": {
+          "registration": "Process student registration requests",
+          "communication": "Communicate with parents",
+          "tracking": "Manage and track application status",
+          "improvement": "Improve our services and website experience"
+        }
+      },
+      "protection": {
+        "title": "3. Data Protection",
+        "desc": "We take appropriate measures to protect your personal data from unauthorized access, loss, or misuse."
+      },
+      "sharing": {
+        "title": "4. Sharing Information",
+        "desc": "We do not sell or share your personal data with third parties, except when required by law or for school administrative purposes."
+      },
+      "cookies": {
+        "title": "5. Cookies",
+        "desc": "Our website may use cookies to improve user experience and analyze website traffic."
+      },
+      "rights": {
+        "title": "6. Your Rights",
+        "desc": "You have the right to:",
+        "items": {
+          "access": "Request access to your data",
+          "delete": "Request correction or deletion of your data"
+        }
+      },
+      "contact": {
+        "title": "7. Contact Us",
+        "desc": "If you have any questions about this Privacy Policy, please contact us through the website."
+      }
+    }
+  },
+
+  "terms": {
+    "back": "Back",
+    "title": "Terms of Service",
+    "lastUpdated": "Last updated:",
+    "intro": "By using this website, you agree to the following terms and conditions.",
+    "footer": "Future Vision Private School",
+    "sections": {
+      "use": {
+        "title": "1. Use of the Website",
+        "desc": "This website is intended to provide information about the school and allow parents to submit registration requests."
+      },
+      "responsibilities": {
+        "title": "2. User Responsibilities",
+        "desc": "You agree to:",
+        "items": {
+          "accurate": "Provide accurate and complete information",
+          "legal": "Not use the website for illegal or harmful purposes"
+        }
+      },
+      "registration": {
+        "title": "3. Registration Process",
+        "desc": "Submitting a registration request does not guarantee acceptance. All applications are reviewed by the school administration."
+      },
+      "ip": {
+        "title": "4. Intellectual Property",
+        "desc": "All content on this website (text, images, design) belongs to Future Vision Private School and may not be copied without permission."
+      },
+      "liability": {
+        "title": "5. Limitation of Liability",
+        "desc": "The school is not responsible for:",
+        "items": {
+          "errors": "Any errors in submitted information",
+          "downtime": "Temporary website downtime"
+        }
+      },
+      "changes": {
+        "title": "6. Changes to Terms",
+        "desc": "We may update these terms at any time. Continued use of the website means you accept the updated terms."
+      },
+      "contact": {
+        "title": "7. Contact",
+        "desc": "For any questions, please contact us through the website."
+      }
+    }
+  },
+  "loading": "Loading",
+  "notFound": {
+    "logoAlt": "School Logo",
+    "title": "Page Not Found",
+    "description": "The page you’re looking for doesn’t exist or may have been moved.",
+    "homeButton": "Go Back Home",
+    "contactButton": "Contact Us",
+    "schoolName": "Future Vision Private School"
+  }
+}

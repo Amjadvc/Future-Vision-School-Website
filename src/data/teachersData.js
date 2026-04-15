@@ -1,0 +1,48 @@
+import { FaMusic, FaFutbol, FaCalculator, FaFlask } from 'react-icons/fa';
+
+export const getTeachers = (t) => [
+  {
+    id: 1,
+    key: 'music',
+    name: t('teachersSection.items.music.name'),
+    role: t('teachersSection.items.music.role'),
+    roleColor: 'var(--color-accent-pink)',
+    accentColor: 'var(--color-accent-pink-soft)',
+    icon: FaMusic,
+    description: t('teachersSection.items.music.description'),
+    image: '/assets/images/teacher-m.webp',
+  },
+  {
+    id: 2,
+    key: 'sports',
+    name: t('teachersSection.items.sports.name'),
+    role: t('teachersSection.items.sports.role'),
+    roleColor: 'var(--color-accent-green)',
+    accentColor: 'var(--color-accent-green-soft)',
+    icon: FaFutbol,
+    description: t('teachersSection.items.sports.description'),
+    image: '/assets/images/teacher-s.webp',
+  },
+  {
+    id: 3,
+    key: 'mathematics',
+    name: t('teachersSection.items.mathematics.name'),
+    role: t('teachersSection.items.mathematics.role'),
+    roleColor: 'var(--color-brand-sky)',
+    accentColor: 'var(--color-accent-blue-soft)',
+    icon: FaCalculator,
+    description: t('teachersSection.items.mathematics.description'),
+    image: '/assets/images/teacher-math.webp',
+  },
+  {
+    id: 4,
+    key: 'science',
+    name: t('teachersSection.items.science.name'),
+    role: t('teachersSection.items.science.role'),
+    roleColor: 'var(--color-accent-orange-deep)',
+    accentColor: 'var(--color-accent-orange-soft)',
+    icon: FaFlask,
+    description: t('teachersSection.items.science.description'),
+    image: '/assets/images/teacher-sc.webp',
+  },
+];

@@ -1,0 +1,53 @@
+import {
+  FaChalkboardTeacher,
+  FaUserTie,
+  FaUsers,
+  FaHandsHelping,
+} from 'react-icons/fa';
+
+export const getPrincipals = (t) => [
+  {
+    id: 1,
+    key: 'principal',
+    name: t('principalsSection.items.principal.name'),
+    role: t('principalsSection.items.principal.role'),
+    roleColor: 'var(--color-brand-sky)',
+    accentColor: 'var(--color-brand-orange)',
+    icon: FaChalkboardTeacher,
+    description: t('principalsSection.items.principal.description'),
+    image: '/assets/images/principals-f-1.webp',
+  },
+  {
+    id: 2,
+    key: 'vicePrincipal',
+    name: t('principalsSection.items.vicePrincipal.name'),
+    role: t('principalsSection.items.vicePrincipal.role'),
+    roleColor: 'var(--color-brand-orange)',
+    accentColor: 'var(--color-brand-sky)',
+    icon: FaUserTie,
+    description: t('principalsSection.items.vicePrincipal.description'),
+    image: '/assets/images/principals-m-1.webp',
+  },
+  {
+    id: 3,
+    key: 'activitiesDirector',
+    name: t('principalsSection.items.activitiesDirector.name'),
+    role: t('principalsSection.items.activitiesDirector.role'),
+    roleColor: 'var(--color-accent-green)',
+    accentColor: 'var(--color-accent-green-soft)',
+    icon: FaUsers,
+    description: t('principalsSection.items.activitiesDirector.description'),
+    image: '/assets/images/principals-f-2.webp',
+  },
+  {
+    id: 4,
+    key: 'studentCounselor',
+    name: t('principalsSection.items.studentCounselor.name'),
+    role: t('principalsSection.items.studentCounselor.role'),
+    roleColor: 'var(--color-accent-purple)',
+    accentColor: 'var(--color-accent-purple-soft)',
+    icon: FaHandsHelping,
+    description: t('principalsSection.items.studentCounselor.description'),
+    image: '/assets/images/principals-m-2.webp',
+  },
+];
